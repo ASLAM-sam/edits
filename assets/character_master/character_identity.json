@@ -1,0 +1,45 @@
+{
+  "character_id": "permanent_hero_anime_male_v1",
+  "status": "LOCKED_PERMANENT",
+  "primary_hero_source": "assets/character_master/reference_frames/hero_source_front.png",
+  "cutout_hero_reference": "assets/character_master/reference_frames/cutout_primary_hero.png",
+  "approved_variations": [
+    "assets/character_master/reference_frames/hero_closeup_moody.png",
+    "assets/character_master/reference_frames/hero_three_quarter.png"
+  ],
+  "palette": {
+    "outline_ink": "#1A151B",
+    "skin_base": "#E0A47B",
+    "skin_mid_cheek": "#E2A67C",
+    "skin_shadow": "#D2966F",
+    "skin_lip_shadow": "#C48058",
+    "skin_eyelid_blink": "#DF9F75",
+    "hair_base": "#262324",
+    "hair_temple_fade": "#1B1A1E",
+    "eye_sclera": "#FFFFFF",
+    "eye_iris": "#141114",
+    "sweatshirt_base": "#E5D5BC",
+    "pants_base": "#232222",
+    "necklace_chain": "#9DA2AE",
+    "pendant_core": "#23202A",
+    "earring": "#141114",
+    "mouth_interior": "#59222A",
+    "tongue": "#CC6E72",
+    "teeth": "#F9EDE6",
+    "brand_purple_bg": "#321746"
+  },
+  "calibrated_rig_coordinates_864x1152": {
+    "native_width": 864,
+    "native_height": 1152,
+    "display_stage_width": 540,
+    "display_stage_height": 720,
+    "head_center_x": 432,
+    "left_eye_x": 384,
+    "right_eye_x": 480,
+    "eye_y": 272,
+    "mouth_cx": 432,
+    "mouth_cy": 356,
+    "neck_y": 424,
+    "waist_y": 1000
+  }
+}

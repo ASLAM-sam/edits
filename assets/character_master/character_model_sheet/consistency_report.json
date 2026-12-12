@@ -1,0 +1,629 @@
+{
+  "reference": "c:\\Users\\AMAN\\Desktop\\edits\\assets\\character_master\\reference_frames\\cutout_primary_hero.png",
+  "total_checked": 22,
+  "passed_count": 22,
+  "failed_count": 0,
+  "sheets": {
+    "turnaround_sheet": "c:\\Users\\AMAN\\Desktop\\edits\\assets\\character_master\\character_model_sheet\\turnaround_sheet.png",
+    "consistency_comparison_sheet": "c:\\Users\\AMAN\\Desktop\\edits\\assets\\character_master\\character_model_sheet\\consistency_comparison_sheet.png",
+    "master_model_sheet": "c:\\Users\\AMAN\\Desktop\\edits\\assets\\character_master\\character_model_sheet\\master_model_sheet.png"
+  },
+  "results": [
+    {
+      "file": "01_front_neutral.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0841,
+        "hair_frac": 0.261,
+        "sweat_frac": 0.4469,
+        "ink_frac": 0.2608,
+        "char_bbox": [
+          145,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.535
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 575,
+        "width_ratio": 0.535
+      }
+    },
+    {
+      "file": "02_front_smiling.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0809,
+        "hair_frac": 0.2529,
+        "sweat_frac": 0.4473,
+        "ink_frac": 0.2638,
+        "char_bbox": [
+          146,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.534
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 574,
+        "width_ratio": 0.534
+      }
+    },
+    {
+      "file": "03_front_talking.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.083,
+        "hair_frac": 0.2611,
+        "sweat_frac": 0.4469,
+        "ink_frac": 0.2608,
+        "char_bbox": [
+          145,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.535
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 575,
+        "width_ratio": 0.535
+      }
+    },
+    {
+      "file": "04_surprised.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0818,
+        "hair_frac": 0.2611,
+        "sweat_frac": 0.4472,
+        "ink_frac": 0.2606,
+        "char_bbox": [
+          145,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.535
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 575,
+        "width_ratio": 0.535
+      }
+    },
+    {
+      "file": "05_excited.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1078,
+        "hair_frac": 0.2446,
+        "sweat_frac": 0.4388,
+        "ink_frac": 0.2613,
+        "char_bbox": [
+          86,
+          78,
+          719,
+          1151
+        ],
+        "width_ratio": 0.59
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1074,
+        "width_px": 634,
+        "width_ratio": 0.59
+      }
+    },
+    {
+      "file": "06_slightly_confused.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0819,
+        "hair_frac": 0.251,
+        "sweat_frac": 0.4475,
+        "ink_frac": 0.2668,
+        "char_bbox": [
+          145,
+          79,
+          719,
+          1151
+        ],
+        "width_ratio": 0.536
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1073,
+        "width_px": 575,
+        "width_ratio": 0.536
+      }
+    },
+    {
+      "file": "07_relaxed_half_lidded.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0837,
+        "hair_frac": 0.2609,
+        "sweat_frac": 0.4469,
+        "ink_frac": 0.2607,
+        "char_bbox": [
+          145,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.535
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 575,
+        "width_ratio": 0.535
+      }
+    },
+    {
+      "file": "08_laughing.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0816,
+        "hair_frac": 0.2523,
+        "sweat_frac": 0.4472,
+        "ink_frac": 0.263,
+        "char_bbox": [
+          146,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.534
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 574,
+        "width_ratio": 0.534
+      }
+    },
+    {
+      "file": "09_serious_explaining.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.152,
+        "hair_frac": 0.2096,
+        "sweat_frac": 0.4369,
+        "ink_frac": 0.2175,
+        "char_bbox": [
+          148,
+          84,
+          716,
+          1151
+        ],
+        "width_ratio": 0.533
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1068,
+        "width_px": 569,
+        "width_ratio": 0.533
+      }
+    },
+    {
+      "file": "10_looking_left.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1123,
+        "hair_frac": 0.2235,
+        "sweat_frac": 0.4717,
+        "ink_frac": 0.2343,
+        "char_bbox": [
+          174,
+          85,
+          716,
+          1151
+        ],
+        "width_ratio": 0.509
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1067,
+        "width_px": 543,
+        "width_ratio": 0.509
+      }
+    },
+    {
+      "file": "11_looking_right.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1187,
+        "hair_frac": 0.2577,
+        "sweat_frac": 0.4289,
+        "ink_frac": 0.2823,
+        "char_bbox": [
+          140,
+          79,
+          670,
+          1151
+        ],
+        "width_ratio": 0.495
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1073,
+        "width_px": 531,
+        "width_ratio": 0.495
+      }
+    },
+    {
+      "file": "12_looking_at_phone.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.2048,
+        "hair_frac": 0.2267,
+        "sweat_frac": 0.3676,
+        "ink_frac": 0.233,
+        "char_bbox": [
+          153,
+          84,
+          711,
+          1151
+        ],
+        "width_ratio": 0.523
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1068,
+        "width_px": 559,
+        "width_ratio": 0.523
+      }
+    },
+    {
+      "file": "13_one_hand_presenting.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1448,
+        "hair_frac": 0.2064,
+        "sweat_frac": 0.4654,
+        "ink_frac": 0.2116,
+        "char_bbox": [
+          38,
+          84,
+          709,
+          1151
+        ],
+        "width_ratio": 0.629
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1068,
+        "width_px": 672,
+        "width_ratio": 0.629
+      }
+    },
+    {
+      "file": "14_pointing_gesture.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.177,
+        "hair_frac": 0.2208,
+        "sweat_frac": 0.401,
+        "ink_frac": 0.229,
+        "char_bbox": [
+          167,
+          84,
+          709,
+          1151
+        ],
+        "width_ratio": 0.508
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1068,
+        "width_px": 543,
+        "width_ratio": 0.508
+      }
+    },
+    {
+      "file": "15_both_hands_explaining.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1363,
+        "hair_frac": 0.2528,
+        "sweat_frac": 0.4013,
+        "ink_frac": 0.2717,
+        "char_bbox": [
+          128,
+          78,
+          734,
+          1151
+        ],
+        "width_ratio": 0.565
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1074,
+        "width_px": 607,
+        "width_ratio": 0.565
+      }
+    },
+    {
+      "file": "16_phone_holding_pose.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1105,
+        "hair_frac": 0.2503,
+        "sweat_frac": 0.4256,
+        "ink_frac": 0.2622,
+        "char_bbox": [
+          96,
+          78,
+          719,
+          1151
+        ],
+        "width_ratio": 0.581
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1074,
+        "width_px": 624,
+        "width_ratio": 0.581
+      }
+    },
+    {
+      "file": "17_final_waving_pose.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.123,
+        "hair_frac": 0.247,
+        "sweat_frac": 0.4306,
+        "ink_frac": 0.2641,
+        "char_bbox": [
+          82,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.593
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 638,
+        "width_ratio": 0.593
+      }
+    },
+    {
+      "file": "turn_01_front.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.0841,
+        "hair_frac": 0.261,
+        "sweat_frac": 0.4469,
+        "ink_frac": 0.2608,
+        "char_bbox": [
+          145,
+          77,
+          719,
+          1151
+        ],
+        "width_ratio": 0.535
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1075,
+        "width_px": 575,
+        "width_ratio": 0.535
+      }
+    },
+    {
+      "file": "turn_02_three_quarter_left.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1123,
+        "hair_frac": 0.2235,
+        "sweat_frac": 0.4717,
+        "ink_frac": 0.2343,
+        "char_bbox": [
+          174,
+          85,
+          716,
+          1151
+        ],
+        "width_ratio": 0.509
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1067,
+        "width_px": 543,
+        "width_ratio": 0.509
+      }
+    },
+    {
+      "file": "turn_03_three_quarter_right.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1187,
+        "hair_frac": 0.2577,
+        "sweat_frac": 0.4289,
+        "ink_frac": 0.2823,
+        "char_bbox": [
+          140,
+          79,
+          670,
+          1151
+        ],
+        "width_ratio": 0.495
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1073,
+        "width_px": 531,
+        "width_ratio": 0.495
+      }
+    },
+    {
+      "file": "turn_04_side_left.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1545,
+        "hair_frac": 0.2981,
+        "sweat_frac": 0.3392,
+        "ink_frac": 0.3174,
+        "char_bbox": [
+          258,
+          78,
+          622,
+          1151
+        ],
+        "width_ratio": 0.34
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1074,
+        "width_px": 365,
+        "width_ratio": 0.34
+      }
+    },
+    {
+      "file": "turn_05_side_right.png",
+      "passed": true,
+      "metrics": {
+        "skin_frac": 0.1545,
+        "hair_frac": 0.2981,
+        "sweat_frac": 0.3392,
+        "ink_frac": 0.3174,
+        "char_bbox": [
+          241,
+          78,
+          605,
+          1151
+        ],
+        "width_ratio": 0.34
+      },
+      "checks": {
+        "has_alpha_transparency": true,
+        "no_bad_crop": true,
+        "hair_palette_match": true,
+        "skin_palette_match": true,
+        "sweatshirt_palette_match": true,
+        "bold_outline_match": true,
+        "height_px": 1074,
+        "width_px": 365,
+        "width_ratio": 0.34
+      }
+    }
+  ]
+}

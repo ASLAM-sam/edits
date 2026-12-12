@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "character_id": "master_anime_male_v1",
+  "fps": 30,
+  "animation_rules": {
+    "no_random_jitter": true,
+    "no_continuous_rotation": true,
+    "no_artificial_camera_shake": true,
+    "pose_transition_frames": 10,
+    "gesture_model": "anticipate -> extend -> hold -> settle"
+  },
+  "presets": {
+    "idle": {
+      "expression": "relaxed_half_lidded",
+      "pose": "neutral_pockets",
+      "viewAngle": "front",
+      "headNodAmp": 0,
+      "breathAmp": 2.2,
+      "blinkIntervalFrames": 96
+    },
+    "speaking": {
+      "expression": "talking",
+      "pose": "neutral_pockets",
+      "viewAngle": "front",
+      "headNodAmp": 1.8,
+      "breathAmp": 2.0,
+      "blinkIntervalFrames": 92
+    },
+    "listening": {
+      "expression": "neutral",
+      "pose": "neutral_pockets",
+      "viewAngle": "three_quarter_right",
+      "headNodAmp": 2.5,
+      "breathAmp": 2.4,
+      "blinkIntervalFrames": 88
+    },
+    "explaining": {
+      "expression": "serious_explaining",
+      "pose": "explaining_both_hands",
+      "viewAngle": "front",
+      "headNodAmp": 2.0,
+      "breathAmp": 2.0,
+      "blinkIntervalFrames": 95
+    },
+    "reacting": {
+      "expression": "surprised",
+      "pose": "neutral_pockets",
+      "viewAngle": "front",
+      "headNodAmp": 0,
+      "breathAmp": 2.0,
+      "blinkIntervalFrames": 110
+    },
+    "presenting": {
+      "expression": "smiling",
+      "pose": "presenting_one_hand",
+      "viewAngle": "three_quarter_right",
+      "headNodAmp": 1.2,
+      "breathAmp": 2.2,
+      "blinkIntervalFrames": 96
+    },
+    "waving": {
+      "expression": "smiling",
+      "pose": "waving",
+      "viewAngle": "front",
+      "headNodAmp": 0,
+      "breathAmp": 2.2,
+      "blinkIntervalFrames": 90
+    },
+    "phone_scroll": {
+      "expression": "relaxed_half_lidded",
+      "pose": "looking_phone",
+      "viewAngle": "front",
+      "headNodAmp": 0.5,
+      "breathAmp": 2.0,
+      "blinkIntervalFrames": 94
+    }
+  }
+}
