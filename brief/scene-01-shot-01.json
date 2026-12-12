@@ -1,0 +1,65 @@
+{
+  "project": "Anime Illustration Brief",
+  "scene": "SCENE 01",
+  "shot": "SHOT 01",
+  "title": "2D Anime-Style Illustration",
+  "subtitle": "Character Design & Composition Brief",
+  "metadata": {
+    "format": "2D Digital",
+    "style": "Anime",
+    "framing": "Medium Shot",
+    "background": "Deep Purple"
+  },
+  "palette": {
+    "backgroundPrimary": "#0D0B10",
+    "cardSurface": "#16131C",
+    "accentPurple": "#8B5CF6",
+    "sceneBackdrop": "#3B1D6A",
+    "skinTone": "#C68B59",
+    "hairColor": "#141418",
+    "sweatshirt": "#E6DCCB",
+    "pants": "#1C1B22"
+  },
+  "tracks": [
+    {
+      "id": "track-01",
+      "number": "TRACK 01",
+      "label": "STYLE",
+      "description": "A 2D anime-style digital illustration of a youthful character, featuring thick, bold outlines and smooth digital coloring with a casual, cool aesthetic."
+    },
+    {
+      "id": "track-02",
+      "number": "TRACK 02",
+      "label": "CHARACTER",
+      "description": "The character is a teenage boy with tan skin, messy and voluminous curly black hair with bangs over his forehead, and a subtle fade on the sides. He has a calm, indifferent, or half-lidded gaze with black eyes, small dark eyebrows, and a small, neutral mouth. He is wearing small black stud earrings in both ears and a thin silver necklace with a round, dark pendant. He wears a loose, oversized beige or light cream-colored sweatshirt with ribbed cuffs and collar, with his hands casually tucked into the pockets of his dark pants."
+    },
+    {
+      "id": "track-03",
+      "number": "TRACK 03",
+      "label": "COMPOSITION",
+      "description": "He is shown in a medium-shot, front-facing view from the waist up. He has a heavy, dark outline that makes him pop, with a soft shadow cast behind him on a solid, deep purple background. The overall style is clean and vibrant, with flat shading and subtle gradients, evoking a laid-back and slightly moody cartoon/anime vibe."
+    }
+  ],
+  "assets": {
+    "primary": {
+      "id": "primary-front",
+      "label": "Primary — Front Medium Shot",
+      "path": "assets/primary/scene-01-shot-01.png",
+      "framing": "Medium Shot (Waist Up, Front-Facing)"
+    },
+    "variations": [
+      {
+        "id": "var-three-quarter",
+        "label": "Variation 01 — 3/4 Cool Pose",
+        "path": "assets/variations/three-quarter.png",
+        "framing": "Medium Shot (3/4 Angle)"
+      },
+      {
+        "id": "var-closeup",
+        "label": "Variation 02 — Moody Close-Up",
+        "path": "assets/variations/closeup-moody.png",
+        "framing": "Medium Close-Up (Chest Up)"
+      }
+    ]
+  }
+}

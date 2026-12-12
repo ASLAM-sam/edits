@@ -1,0 +1,971 @@
+{
+  "chunks": [
+    {
+      "startFrame": 0,
+      "endFrame": 31,
+      "words": [
+        {
+          "text": "SUN",
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "text": "BHAI,",
+          "startFrame": 13,
+          "endFrame": 30
+        }
+      ]
+    },
+    {
+      "startFrame": 37,
+      "endFrame": 65,
+      "words": [
+        {
+          "text": "PAISA",
+          "startFrame": 37,
+          "endFrame": 47
+        },
+        {
+          "text": "KAMANA",
+          "startFrame": 46,
+          "endFrame": 58
+        },
+        {
+          "text": "HAI",
+          "startFrame": 57,
+          "endFrame": 67
+        }
+      ]
+    },
+    {
+      "startFrame": 66,
+      "endFrame": 79,
+      "words": [
+        {
+          "text": "YA",
+          "startFrame": 66,
+          "endFrame": 70
+        },
+        {
+          "text": "BAS",
+          "startFrame": 69,
+          "endFrame": 75
+        },
+        {
+          "text": "DIN",
+          "startFrame": 74,
+          "endFrame": 81
+        }
+      ]
+    },
+    {
+      "startFrame": 80,
+      "endFrame": 97,
+      "words": [
+        {
+          "text": "BHAR",
+          "startFrame": 80,
+          "endFrame": 86
+        },
+        {
+          "text": "PHONE",
+          "startFrame": 85,
+          "endFrame": 93
+        },
+        {
+          "text": "PE",
+          "startFrame": 92,
+          "endFrame": 99
+        }
+      ]
+    },
+    {
+      "startFrame": 98,
+      "endFrame": 116,
+      "words": [
+        {
+          "text": "REELS",
+          "startFrame": 98,
+          "endFrame": 107
+        },
+        {
+          "text": "HI",
+          "startFrame": 106,
+          "endFrame": 111
+        },
+        {
+          "text": "SCROLL",
+          "startFrame": 110,
+          "endFrame": 118
+        }
+      ]
+    },
+    {
+      "startFrame": 117,
+      "endFrame": 145,
+      "words": [
+        {
+          "text": "KARTA",
+          "startFrame": 117,
+          "endFrame": 125
+        },
+        {
+          "text": "RAHEGA?",
+          "startFrame": 124,
+          "endFrame": 144
+        }
+      ]
+    },
+    {
+      "startFrame": 156,
+      "endFrame": 179,
+      "words": [
+        {
+          "text": "EK",
+          "startFrame": 156,
+          "endFrame": 158
+        },
+        {
+          "text": "SIMPLE",
+          "startFrame": 157,
+          "endFrame": 168
+        },
+        {
+          "text": "REFERRAL",
+          "startFrame": 167,
+          "endFrame": 181
+        }
+      ]
+    },
+    {
+      "startFrame": 180,
+      "endFrame": 211,
+      "words": [
+        {
+          "text": "OPPORTUNITY",
+          "startFrame": 180,
+          "endFrame": 192
+        },
+        {
+          "text": "HAI.",
+          "startFrame": 191,
+          "endFrame": 210
+        }
+      ]
+    },
+    {
+      "startFrame": 220,
+      "endFrame": 232,
+      "words": [
+        {
+          "text": "ANGEL",
+          "startFrame": 220,
+          "endFrame": 223
+        },
+        {
+          "text": "ONE",
+          "startFrame": 222,
+          "endFrame": 230
+        },
+        {
+          "text": "KA",
+          "startFrame": 229,
+          "endFrame": 234
+        }
+      ]
+    },
+    {
+      "startFrame": 233,
+      "endFrame": 256,
+      "words": [
+        {
+          "text": "ACCOUNT",
+          "startFrame": 233,
+          "endFrame": 242
+        },
+        {
+          "text": "REFER",
+          "startFrame": 241,
+          "endFrame": 247
+        },
+        {
+          "text": "KAR",
+          "startFrame": 246,
+          "endFrame": 258
+        }
+      ]
+    },
+    {
+      "startFrame": 257,
+      "endFrame": 286,
+      "words": [
+        {
+          "text": "AUR",
+          "startFrame": 257,
+          "endFrame": 270
+        },
+        {
+          "text": "HAR",
+          "startFrame": 269,
+          "endFrame": 275
+        },
+        {
+          "text": "SUCCESSFUL",
+          "startFrame": 274,
+          "endFrame": 288
+        }
+      ]
+    },
+    {
+      "startFrame": 287,
+      "endFrame": 317,
+      "words": [
+        {
+          "text": "ELIGIBLE",
+          "startFrame": 287,
+          "endFrame": 304
+        },
+        {
+          "text": "REFERRAL",
+          "startFrame": 303,
+          "endFrame": 313
+        },
+        {
+          "text": "PE",
+          "startFrame": 312,
+          "endFrame": 319
+        }
+      ]
+    },
+    {
+      "startFrame": 318,
+      "endFrame": 340,
+      "words": [
+        {
+          "text": "KAMA",
+          "startFrame": 318,
+          "endFrame": 324
+        },
+        {
+          "text": "SAKTA",
+          "startFrame": 323,
+          "endFrame": 335
+        },
+        {
+          "text": "HAI",
+          "startFrame": 334,
+          "endFrame": 342
+        }
+      ]
+    },
+    {
+      "startFrame": 341,
+      "endFrame": 384,
+      "words": [
+        {
+          "text": "₹150",
+          "startFrame": 341,
+          "endFrame": 359
+        },
+        {
+          "text": "RUPAYE.",
+          "startFrame": 358,
+          "endFrame": 383
+        }
+      ]
+    },
+    {
+      "startFrame": 389,
+      "endFrame": 408,
+      "words": [
+        {
+          "text": "AUR",
+          "startFrame": 389,
+          "endFrame": 395
+        },
+        {
+          "text": "TERE",
+          "startFrame": 394,
+          "endFrame": 399
+        },
+        {
+          "text": "FRIEND",
+          "startFrame": 398,
+          "endFrame": 410
+        }
+      ]
+    },
+    {
+      "startFrame": 409,
+      "endFrame": 427,
+      "words": [
+        {
+          "text": "KE",
+          "startFrame": 409,
+          "endFrame": 414
+        },
+        {
+          "text": "REFERRAL",
+          "startFrame": 413,
+          "endFrame": 423
+        },
+        {
+          "text": "SE",
+          "startFrame": 422,
+          "endFrame": 429
+        }
+      ]
+    },
+    {
+      "startFrame": 428,
+      "endFrame": 455,
+      "words": [
+        {
+          "text": "BHI",
+          "startFrame": 428,
+          "endFrame": 440
+        },
+        {
+          "text": "₹100",
+          "startFrame": 439,
+          "endFrame": 450
+        },
+        {
+          "text": "RUPAYE",
+          "startFrame": 449,
+          "endFrame": 457
+        }
+      ]
+    },
+    {
+      "startFrame": 456,
+      "endFrame": 477,
+      "words": [
+        {
+          "text": "KA",
+          "startFrame": 456,
+          "endFrame": 463
+        },
+        {
+          "text": "BONUS!",
+          "startFrame": 462,
+          "endFrame": 476
+        }
+      ]
+    },
+    {
+      "startFrame": 489,
+      "endFrame": 510,
+      "words": [
+        {
+          "text": "PROCESS",
+          "startFrame": 489,
+          "endFrame": 498
+        },
+        {
+          "text": "BHI",
+          "startFrame": 497,
+          "endFrame": 504
+        },
+        {
+          "text": "SIMPLE",
+          "startFrame": 503,
+          "endFrame": 512
+        }
+      ]
+    },
+    {
+      "startFrame": 511,
+      "endFrame": 526,
+      "words": [
+        {
+          "text": "HAI.",
+          "startFrame": 511,
+          "endFrame": 525
+        }
+      ]
+    },
+    {
+      "startFrame": 530,
+      "endFrame": 550,
+      "words": [
+        {
+          "text": "INTERESTED",
+          "startFrame": 530,
+          "endFrame": 540
+        },
+        {
+          "text": "FRIEND",
+          "startFrame": 539,
+          "endFrame": 549
+        },
+        {
+          "text": "KO",
+          "startFrame": 548,
+          "endFrame": 552
+        }
+      ]
+    },
+    {
+      "startFrame": 551,
+      "endFrame": 568,
+      "words": [
+        {
+          "text": "REFER",
+          "startFrame": 551,
+          "endFrame": 559
+        },
+        {
+          "text": "KAR,",
+          "startFrame": 558,
+          "endFrame": 570
+        }
+      ]
+    },
+    {
+      "startFrame": 569,
+      "endFrame": 592,
+      "words": [
+        {
+          "text": "ACCOUNT",
+          "startFrame": 569,
+          "endFrame": 581
+        },
+        {
+          "text": "OPENING",
+          "startFrame": 580,
+          "endFrame": 590
+        },
+        {
+          "text": "KA",
+          "startFrame": 589,
+          "endFrame": 594
+        }
+      ]
+    },
+    {
+      "startFrame": 593,
+      "endFrame": 613,
+      "words": [
+        {
+          "text": "PROCESS",
+          "startFrame": 593,
+          "endFrame": 604
+        },
+        {
+          "text": "COMPLETE",
+          "startFrame": 603,
+          "endFrame": 615
+        }
+      ]
+    },
+    {
+      "startFrame": 614,
+      "endFrame": 627,
+      "words": [
+        {
+          "text": "KARWA,",
+          "startFrame": 614,
+          "endFrame": 626
+        }
+      ]
+    },
+    {
+      "startFrame": 634,
+      "endFrame": 658,
+      "words": [
+        {
+          "text": "AUR",
+          "startFrame": 634,
+          "endFrame": 639
+        },
+        {
+          "text": "ELIGIBILITY",
+          "startFrame": 638,
+          "endFrame": 648
+        },
+        {
+          "text": "AUR",
+          "startFrame": 647,
+          "endFrame": 660
+        }
+      ]
+    },
+    {
+      "startFrame": 659,
+      "endFrame": 686,
+      "words": [
+        {
+          "text": "VERIFICATION",
+          "startFrame": 659,
+          "endFrame": 672
+        },
+        {
+          "text": "COMPLETE",
+          "startFrame": 671,
+          "endFrame": 688
+        }
+      ]
+    },
+    {
+      "startFrame": 687,
+      "endFrame": 718,
+      "words": [
+        {
+          "text": "HONE",
+          "startFrame": 687,
+          "endFrame": 696
+        },
+        {
+          "text": "PAR",
+          "startFrame": 695,
+          "endFrame": 704
+        },
+        {
+          "text": "REFERRAL",
+          "startFrame": 703,
+          "endFrame": 720
+        }
+      ]
+    },
+    {
+      "startFrame": 719,
+      "endFrame": 753,
+      "words": [
+        {
+          "text": "REWARD",
+          "startFrame": 719,
+          "endFrame": 731
+        },
+        {
+          "text": "MIL",
+          "startFrame": 730,
+          "endFrame": 737
+        },
+        {
+          "text": "SAKTA",
+          "startFrame": 736,
+          "endFrame": 755
+        }
+      ]
+    },
+    {
+      "startFrame": 754,
+      "endFrame": 757,
+      "words": [
+        {
+          "text": "HAI.",
+          "startFrame": 754,
+          "endFrame": 759
+        }
+      ]
+    },
+    {
+      "startFrame": 758,
+      "endFrame": 780,
+      "words": [
+        {
+          "text": "MATLAB",
+          "startFrame": 758,
+          "endFrame": 770
+        },
+        {
+          "text": "KHUD",
+          "startFrame": 769,
+          "endFrame": 778
+        },
+        {
+          "text": "BHI",
+          "startFrame": 777,
+          "endFrame": 782
+        }
+      ]
+    },
+    {
+      "startFrame": 781,
+      "endFrame": 799,
+      "words": [
+        {
+          "text": "REFER",
+          "startFrame": 781,
+          "endFrame": 790
+        },
+        {
+          "text": "KAR,",
+          "startFrame": 789,
+          "endFrame": 798
+        }
+      ]
+    },
+    {
+      "startFrame": 805,
+      "endFrame": 821,
+      "words": [
+        {
+          "text": "APNE",
+          "startFrame": 805,
+          "endFrame": 809
+        },
+        {
+          "text": "FRIENDS",
+          "startFrame": 808,
+          "endFrame": 819
+        },
+        {
+          "text": "KO",
+          "startFrame": 818,
+          "endFrame": 823
+        }
+      ]
+    },
+    {
+      "startFrame": 822,
+      "endFrame": 838,
+      "words": [
+        {
+          "text": "BHI",
+          "startFrame": 822,
+          "endFrame": 826
+        },
+        {
+          "text": "BATA.",
+          "startFrame": 825,
+          "endFrame": 837
+        }
+      ]
+    },
+    {
+      "startFrame": 848,
+      "endFrame": 860,
+      "words": [
+        {
+          "text": "AUR",
+          "startFrame": 848,
+          "endFrame": 853
+        },
+        {
+          "text": "YE",
+          "startFrame": 852,
+          "endFrame": 860
+        },
+        {
+          "text": "TOH",
+          "startFrame": 859,
+          "endFrame": 862
+        }
+      ]
+    },
+    {
+      "startFrame": 861,
+      "endFrame": 883,
+      "words": [
+        {
+          "text": "BAS",
+          "startFrame": 861,
+          "endFrame": 868
+        },
+        {
+          "text": "SHURUWAT",
+          "startFrame": 867,
+          "endFrame": 882
+        },
+        {
+          "text": "HAI",
+          "startFrame": 881,
+          "endFrame": 885
+        }
+      ]
+    },
+    {
+      "startFrame": 884,
+      "endFrame": 892,
+      "words": [
+        {
+          "text": "BHAI.",
+          "startFrame": 884,
+          "endFrame": 894
+        }
+      ]
+    },
+    {
+      "startFrame": 893,
+      "endFrame": 925,
+      "words": [
+        {
+          "text": "AAGE",
+          "startFrame": 893,
+          "endFrame": 912
+        },
+        {
+          "text": "BHI",
+          "startFrame": 911,
+          "endFrame": 921
+        },
+        {
+          "text": "AISE",
+          "startFrame": 920,
+          "endFrame": 927
+        }
+      ]
+    },
+    {
+      "startFrame": 926,
+      "endFrame": 940,
+      "words": [
+        {
+          "text": "AUR",
+          "startFrame": 926,
+          "endFrame": 935
+        },
+        {
+          "text": "REFERRAL",
+          "startFrame": 934,
+          "endFrame": 942
+        }
+      ]
+    },
+    {
+      "startFrame": 941,
+      "endFrame": 966,
+      "words": [
+        {
+          "text": "OPPORTUNITIES",
+          "startFrame": 941,
+          "endFrame": 955
+        },
+        {
+          "text": "LAANE",
+          "startFrame": 954,
+          "endFrame": 968
+        }
+      ]
+    },
+    {
+      "startFrame": 967,
+      "endFrame": 993,
+      "words": [
+        {
+          "text": "WALE",
+          "startFrame": 967,
+          "endFrame": 978
+        },
+        {
+          "text": "HAIN",
+          "startFrame": 977,
+          "endFrame": 987
+        },
+        {
+          "text": "JAHAN",
+          "startFrame": 986,
+          "endFrame": 995
+        }
+      ]
+    },
+    {
+      "startFrame": 994,
+      "endFrame": 1020,
+      "words": [
+        {
+          "text": "SIMPLE",
+          "startFrame": 994,
+          "endFrame": 1004
+        },
+        {
+          "text": "ACCOUNT",
+          "startFrame": 1003,
+          "endFrame": 1013
+        },
+        {
+          "text": "OPENING",
+          "startFrame": 1012,
+          "endFrame": 1022
+        }
+      ]
+    },
+    {
+      "startFrame": 1021,
+      "endFrame": 1041,
+      "words": [
+        {
+          "text": "KE",
+          "startFrame": 1021,
+          "endFrame": 1027
+        },
+        {
+          "text": "THROUGH",
+          "startFrame": 1026,
+          "endFrame": 1034
+        },
+        {
+          "text": "EARN",
+          "startFrame": 1033,
+          "endFrame": 1043
+        }
+      ]
+    },
+    {
+      "startFrame": 1042,
+      "endFrame": 1063,
+      "words": [
+        {
+          "text": "KARNE",
+          "startFrame": 1042,
+          "endFrame": 1051
+        },
+        {
+          "text": "KA",
+          "startFrame": 1050,
+          "endFrame": 1056
+        },
+        {
+          "text": "MAUKA",
+          "startFrame": 1055,
+          "endFrame": 1065
+        }
+      ]
+    },
+    {
+      "startFrame": 1064,
+      "endFrame": 1080,
+      "words": [
+        {
+          "text": "MILEGA.",
+          "startFrame": 1064,
+          "endFrame": 1082
+        }
+      ]
+    },
+    {
+      "startFrame": 1081,
+      "endFrame": 1111,
+      "words": [
+        {
+          "text": "INTERESTED",
+          "startFrame": 1081,
+          "endFrame": 1099
+        },
+        {
+          "text": "HAI?",
+          "startFrame": 1098,
+          "endFrame": 1110
+        }
+      ]
+    },
+    {
+      "startFrame": 1118,
+      "endFrame": 1135,
+      "words": [
+        {
+          "text": "TO",
+          "startFrame": 1118,
+          "endFrame": 1119
+        },
+        {
+          "text": "ABHI",
+          "startFrame": 1118,
+          "endFrame": 1129
+        },
+        {
+          "text": "MUJHE",
+          "startFrame": 1128,
+          "endFrame": 1137
+        }
+      ]
+    },
+    {
+      "startFrame": 1136,
+      "endFrame": 1170,
+      "words": [
+        {
+          "text": "DM",
+          "startFrame": 1136,
+          "endFrame": 1144
+        },
+        {
+          "text": "KAR",
+          "startFrame": 1143,
+          "endFrame": 1152
+        },
+        {
+          "text": "'REFER'",
+          "startFrame": 1151,
+          "endFrame": 1169
+        }
+      ]
+    },
+    {
+      "startFrame": 1178,
+      "endFrame": 1213,
+      "words": [
+        {
+          "text": "DETAILS",
+          "startFrame": 1178,
+          "endFrame": 1187
+        },
+        {
+          "text": "SAMJHA",
+          "startFrame": 1186,
+          "endFrame": 1197
+        },
+        {
+          "text": "DUNGA.",
+          "startFrame": 1196,
+          "endFrame": 1214
+        }
+      ]
+    },
+    {
+      "startFrame": 1214,
+      "endFrame": 1235,
+      "words": [
+        {
+          "text": "CHALO",
+          "startFrame": 1214,
+          "endFrame": 1221
+        },
+        {
+          "text": "BHAI,",
+          "startFrame": 1220,
+          "endFrame": 1234
+        }
+      ]
+    },
+    {
+      "startFrame": 1240,
+      "endFrame": 1260,
+      "words": [
+        {
+          "text": "REELS",
+          "startFrame": 1240,
+          "endFrame": 1247
+        },
+        {
+          "text": "KE",
+          "startFrame": 1246,
+          "endFrame": 1251
+        },
+        {
+          "text": "SAATH",
+          "startFrame": 1250,
+          "endFrame": 1262
+        }
+      ]
+    },
+    {
+      "startFrame": 1261,
+      "endFrame": 1290,
+      "words": [
+        {
+          "text": "REFERRALS",
+          "startFrame": 1261,
+          "endFrame": 1272
+        },
+        {
+          "text": "BHI!",
+          "startFrame": 1271,
+          "endFrame": 1289
+        }
+      ]
+    }
+  ]
+}

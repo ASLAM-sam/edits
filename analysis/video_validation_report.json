@@ -1,0 +1,40 @@
+{
+  "video": "c:\\Users\\AMAN\\Desktop\\edits\\output\\angel_one_referral_final.mp4",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "frames": 1374,
+    "av_start_offset_sec": 0.0
+  },
+  "check_a_idle_jitter": {
+    "passed": true,
+    "idle_hair_mean_diff": 0.9074,
+    "idle_hair_max_diff": 1.9934
+  },
+  "check_b_lipsync_vs_audio": {
+    "passed": true,
+    "loud_speech_windows": 200,
+    "active_mouth_windows": 198,
+    "speech_sync_ratio": 0.99,
+    "max_consecutive_static_speech_frames": 6
+  },
+  "check_c_fixed_anchor": {
+    "passed": true,
+    "sampled_frames": 18,
+    "detected_faces": 18,
+    "dx_span_px": 2.29,
+    "dy_span_px": 5.4,
+    "width_span_px": 3.0
+  },
+  "check_d_no_blue_purple_theme": {
+    "passed": true,
+    "max_blue_purple_pixel_ratio": 0.0001
+  },
+  "check_e_no_black_end_frame": {
+    "passed": true,
+    "last_frame_mean_luma": 47.65
+  },
+  "all_checks_passed": true,
+  "face_contact_sheet": "c:\\Users\\AMAN\\Desktop\\edits\\output\\validation_12frames_face.png"
+}

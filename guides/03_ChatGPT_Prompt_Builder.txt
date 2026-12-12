@@ -1,0 +1,36 @@
+STEP: LET CHATGPT WRITE YOUR MASTER PROMPT
+==========================================================================
+In the video I gave ChatGPT two files — my script (.txt) and the reference
+video (.mp4) — and asked it to write the editing master prompt for Antigravity.
+
+HOW
+  1. Open ChatGPT (free works).
+  2. Attach your script .txt and your reference video .mp4.
+  3. Paste the text below and send.
+  4. Copy the master prompt it gives you -> paste it into Antigravity.
+     (Or use 04_Editing_Master_Prompt.txt directly and fill in the blanks.)
+
+
+COPY EVERYTHING BELOW THIS LINE
+--------------------------------------------------------------------------
+
+I have attached two files:
+1. My script / voiceover text for a [LENGTH, e.g. 30-second] YouTube [INTRO / VIDEO].
+2. A reference video whose editing style I want to copy.
+
+Watch and analyse the reference video carefully: colour grading, typography, text masking and reveal effects, transitions, pacing, camera movement, sound design and overall energy.
+
+Then write ONE detailed "MASTER PROMPT" that I can give to an AI coding agent (Google Antigravity) that will edit my video using Remotion, HyperFrames, FFmpeg and Whisper on my own PC.
+
+The master prompt must include:
+- Objective: the length, aspect ratio (16:9 landscape, 1920x1080) and that it must match the reference style.
+- Visual style & replication: aspect-ratio adaptation if the reference is vertical, exact style matching (colours, fonts, rhythm, transitions), the signature text effects you saw (describe them precisely).
+- Content & pacing: every cut, animation and text must be synced to my voiceover / script word by word.
+- Brand visuals: whenever I mention a tool, app, website or brand, show its official logo or real interface — not just text.
+- Asset sourcing: download clean, official logos/assets from reliable sources; if something is missing, ask me.
+- Sound design: background music under my voice with ducking, and subtle sound effects on key animations.
+- Tool & workflow execution: analyse reference -> plan scenes -> build -> render -> inspect frames -> improve -> render final.
+- Quality control: check rendered frames for errors, overlapping text, cut-off elements and sync problems before delivering.
+- Deliverable: one finished MP4.
+
+Write it in clear English, using headings and bullet points, ready to copy and paste.

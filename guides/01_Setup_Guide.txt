@@ -1,0 +1,59 @@
+SETUP GUIDE — Google Antigravity as a free AI video editor
+==========================================================================
+Works on Windows, macOS and Linux. The screenshots in the video are Windows.
+
+
+STEP 1 — Install Google Antigravity
+  1. Go to https://antigravity.google/ and download Antigravity for your system.
+  2. Install it and sign in with your Google account.
+  3. Free plan: you get a usage quota. When it runs out, wait for it to reset.
+
+
+STEP 2 — Make a project folder
+  1. Create a new empty folder, for example:  AI VIDEO EDITOR
+  2. In Antigravity: open that folder as your workspace.
+  3. Inside it, create a folder called:  References
+
+
+STEP 3 — Pick the model
+  1. In the Antigravity chat box, click the model selector (bottom of the chat).
+  2. Choose the strongest model available on your free plan
+     (in the video: "Gemini 4 Hydrogen" with "High" thinking).
+     The list may look different for you; names and limits change over time.
+
+
+STEP 4 — Install the editing tools (Antigravity does it for you)
+  1. Open 02_Install_Tools_Prompt.txt, copy everything, paste it into the
+     Antigravity chat and send.
+  2. Antigravity installs and tests:
+       - Node.js / Python (if missing)
+       - FFmpeg + FFprobe      (cutting, encoding, audio)
+       - Whisper (whisper.cpp) (word-level subtitles / timing from your voice)
+       - Remotion              (motion graphics with code)
+       - HyperFrames           (HTML-based motion graphics and video rendering)
+       - Video analysis skill  (https://github.com/bradautomates/claude-video)
+  3. When Antigravity asks for permission to run a command, read it, then allow it.
+  4. At the end it shows a table: every tool with a "test passed" result.
+     If one fails, just reply: "Fix the failed tool and test it again."
+
+
+STEP 5 — Add your files
+  Put these in the References folder:
+    - your reference video (the editing style you want to copy, e.g. a
+      Pinterest / YouTube Short you like)
+    - your script as a .txt file, and/or your recorded voiceover / raw footage
+    - any logos, images or screenshots you want to appear in the video
+
+
+STEP 6 — Edit
+  1. Build your master prompt with 03_ChatGPT_Prompt_Builder.txt
+     (or fill in 04_Editing_Master_Prompt.txt yourself).
+  2. Paste it into Antigravity and send. It analyses the reference, plans
+     the scenes, builds the animations and renders an MP4.
+  3. Watch the result. Then use 05_Upgrade_Prompt.txt with your notes.
+     Small changes: you can also just say them, e.g. "Make the logo bigger at 0:12".
+
+
+SPEED TIPS
+  - Start with a short video (20–60 s) to learn the workflow.
+  - Rendering long videos is heavy for your PC; close other apps while it renders.

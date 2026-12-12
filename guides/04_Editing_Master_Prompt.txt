@@ -1,0 +1,60 @@
+TECH GPT — PREMIUM AI VIDEO EDITING MASTER PROMPT
+==========================================================================
+Based on the master prompt used in the video. Fill in the [BRACKETS],
+then copy everything below the line and paste it into Antigravity.
+Your files should already be in the workspace (see 01_Setup_Guide.txt).
+
+
+COPY EVERYTHING BELOW THIS LINE
+--------------------------------------------------------------------------
+
+# PREMIUM AI VIDEO EDITING — MASTER PROMPT
+
+## 1. PRIMARY OBJECTIVE
+Act as an elite professional video editor, motion graphics designer, creative director, typography specialist, sound designer and animation engineer.
+
+Create a high-energy, professional [LENGTH, e.g. 30-second] YouTube [INTRO / VIDEO] in 16:9 landscape (1920x1080, 60 fps), modelled directly on the provided reference video.
+
+Input files (in this workspace):
+- Reference video: [References/reference.mp4]
+- Script / voiceover: [References/script.txt] and/or [References/voiceover.wav or raw footage .mp4]
+- Extra assets (optional): [References/ logos, screenshots, images]
+
+## 2. VISUAL STYLE & REPLICATION (STRICT MATCH)
+- Aspect-ratio adaptation: if the reference is 9:16 (vertical), adapt and compose the whole layout cleanly for 16:9 while keeping the same visual energy, pacing and framing.
+- Exact style matching: replicate the reference's colour grading, typography, editing rhythm, transitions and animation style — frame for frame in spirit.
+- Signature text effects: study how text is styled and masked in the reference (split-screen reveals, partially cropped / masked text sliding across elements, dynamic kinetic typography) and use that exact treatment throughout.
+- Keep one consistent style from start to finish. No random decoration, no generic stock "AI" visuals.
+
+## 3. CONTENT & PACING
+- Sync every visual, cut and animation to my voiceover / script and natural speaking style. Use Whisper word timestamps so visuals land ON the spoken word.
+- Fast, word-synced pace: new visual information every 1–3 seconds; entrances short and snappy.
+- Show, don't just write: when I mention a tool, app, website or brand, show its official logo, real interface or a clean mockup of it — not only text.
+- Never put persistent subtitles over the whole video unless I ask for them.
+
+## 4. ASSET SOURCING
+- Source and download clean, transparent PNG/SVG versions of official logos and assets from reliable sources (official brand pages, Wikimedia Commons, Simple Icons).
+- Do not invent fake logos, fake statistics or fake screenshots.
+- If a logo, brand asset or custom file is missing or hard to find, stop and ask me — I will provide it.
+
+## 5. SOUND DESIGN
+- Keep my original voice clear and in sync. Gentle cleanup only (noise reduction, EQ, light compression).
+- Background music under the voice with automatic ducking; slightly louder in pauses.
+- Subtle sound effects on key moments (logo reveals, transitions, clicks, success moments). Not on everything.
+- Final loudness about -14 LUFS, no clipping.
+
+## 6. TOOL & WORKFLOW EXECUTION
+Use the local tools installed in this workspace: Remotion and/or HyperFrames for motion graphics, FFmpeg for cutting/encoding/audio, Whisper for word timing, and the video analysis skill to break down the reference video.
+
+Work in this order:
+Analyse reference + voiceover -> Plan scenes (timeline with timestamps) -> Build -> Render -> Inspect -> Improve -> Render final output.
+
+- Inspect real rendered frames (not just the code) for: overlapping or cut-off text, elements leaving the frame, wrong logos, empty or overcrowded screens, audio/video sync.
+- Fix every problem you find, then render again.
+- Continue through all independent stages without requesting unnecessary approvals.
+- If a genuine blocker prevents completion, preserve all progress, identify the blocker clearly and explain exactly what is required.
+
+## 7. DELIVERABLE
+A polished, ready-to-upload [LENGTH] 16:9 MP4 that blends my voice, personality and topic with the high-retention editing, colour and kinetic text style of the reference video. Tell me the file path, duration and what you checked.
+
+START BY ANALYSING THE PROVIDED REFERENCE VIDEO AND VOICEOVER. THEN IMPLEMENT AND RENDER THE COMPLETE VIDEO.

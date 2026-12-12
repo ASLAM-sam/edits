@@ -1,0 +1,30 @@
+COPY EVERYTHING BELOW THIS LINE AND PASTE IT INTO ANTIGRAVITY
+--------------------------------------------------------------------------
+
+Set up this workspace as a local AI video editing studio. Install, configure and TEST every tool below. Use free, local tools only — no paid APIs or subscriptions.
+
+TOOLS TO INSTALL
+1. FFmpeg and FFprobe (video/audio encoding and inspection).
+2. Whisper (whisper.cpp or another local Whisper build) with a multilingual model, for word-level timestamps from my voice.
+3. Remotion (create a small Remotion project inside this workspace, e.g. tools/remotion-studio).
+4. HyperFrames (https://github.com/heygen-com/hyperframes) — install the CLI and run its doctor/health check.
+5. The video analysis skill from https://github.com/bradautomates/claude-video — install it so you can use it in this workspace to extract frames, timestamps and transcripts from reference videos.
+6. Node.js, Python, Git and any other dependency these tools need, only if they are missing.
+
+RULES
+- Check what is already installed before installing anything.
+- Add tools to PATH where needed so they work in new terminals.
+- Keep everything inside this workspace where possible.
+- Never ask me for passwords, API keys or tokens, and never store any in the project.
+- Do not delete or modify my existing files.
+
+TEST EACH TOOL ON A SHORT SAMPLE
+- FFmpeg: encode a 2-second test MP4 and verify its streams with ffprobe.
+- Whisper: transcribe a short sample audio clip.
+- Remotion: render a 2-second test composition to MP4.
+- HyperFrames: run the doctor check and render a short test clip.
+- Video analysis skill: extract timestamped frames from a short sample video.
+
+WHEN DONE
+Show me a table: Tool | Version / location | Test result.
+If anything fails, fix it and test again. Clean up temporary test files afterwards, then tell me the studio is ready.

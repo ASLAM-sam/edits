@@ -1,0 +1,87 @@
+{
+  "project": "Angel One DRA — Anime Motion Graphics Instagram Reel",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 1425,
+  "durationSeconds": 47.5,
+  "masterVoiceoverSeconds": 43.73,
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "name": "Scene 01 — The Hook & Opportunity Reveal",
+      "startSec": 0.0,
+      "endSec": 7.1,
+      "startFrame": 0,
+      "endFrame": 213,
+      "narration": "Sun bhai, paisa kamana hai ya bas din bhar phone pe reels hi scroll karta rahega? Ek simple referral opportunity hai.",
+      "poses": ["pose_scroll.png", "pose_surprised.png"],
+      "keyVisuals": [
+        "Deep purple cyber-grid & floating reel cards",
+        "Phone screen push-in & screen-breaking transition at 3.25s",
+        "SIRF REELS BANA RAHE HO? (1.15s)",
+        "REFERRAL OPPORTUNITY BHI CHECK KARO! (4.85s)"
+      ]
+    },
+    {
+      "id": "scene-02-angelone-dra",
+      "name": "Scene 02 — Introducing Angel One DRA & Creator Opportunity",
+      "startSec": 7.1,
+      "endSec": 16.1,
+      "startFrame": 213,
+      "endFrame": 483,
+      "narration": "Angel One ka account refer kar aur har successful eligible referral pe kama sakta hai ₹150. Aur tere friend ke referral se bhi ₹100 ka bonus!",
+      "poses": ["pose_pointing.png"],
+      "keyVisuals": [
+        "Official AngelOne® logo reveal + DRA PROGRAMME / FOR SOCIAL MEDIA CREATORS",
+        "Animated flow: CREATOR -> REFERRAL -> INTERESTED PERSON",
+        "Word-synced reward callouts: ₹150 (11.35s) & +₹100 Friend Bonus (14.62s) labeled Subject to Eligibility"
+      ]
+    },
+    {
+      "id": "scene-03-eligibility-workflow",
+      "name": "Scene 03 — Eligibility & 6-Step Referral Workflow",
+      "startSec": 16.1,
+      "endSec": 25.15,
+      "startFrame": 483,
+      "endFrame": 755,
+      "narration": "Process bhi simple hai. Interested friend ko refer kar, account opening ka process complete karwa, aur eligibility aur verification complete hone par referral reward mil sakta hai.",
+      "poses": ["pose_explaining.png", "pose_pointing.png"],
+      "keyVisuals": [
+        "Layered 2D Eligibility Panel: EXISTING ANGEL ONE CLIENT + Verification Check",
+        "Sequential 6-step animated workflow with SVG connectors & checkmarks",
+        "Steps 1-6: Register DRA -> Dashboard (Illustrative) -> Link -> Share+Consent -> Submit Lead -> Angel One Verification"
+      ]
+    },
+    {
+      "id": "scene-04-conditions-trust",
+      "name": "Scene 04 — 30-Day Condition & Trust / Responsibility",
+      "startSec": 25.15,
+      "endSec": 36.1,
+      "startFrame": 755,
+      "endFrame": 1083,
+      "narration": "Matlab khud bhi refer kar, apne friends ko bhi bata! Aur yeh to bas shuruwat hai bhai. Aage bhi aise aur referral opportunities laane wale hain jahan simple account opening ke through earn karne ka mauka milega.",
+      "poses": ["pose_three_quarter.png", "pose_serious.png"],
+      "keyVisuals": [
+        "Creator network flow + controlled visual pause for 30 DAYS calendar milestone",
+        "Warning badge: EXISTING / POTENTIAL ANGEL ONE CLIENTS ARE NOT ELIGIBLE",
+        "Calm direct-to-camera Trust statements: NO GUARANTEED INCOME / NO TRADING INDUCEMENT / NO INVESTMENT ADVICE"
+      ]
+    },
+    {
+      "id": "scene-05-dashboard-cta",
+      "name": "Scene 05 — Illustrative Dashboard, Final CTA & Disclaimer",
+      "startSec": 36.1,
+      "endSec": 47.5,
+      "startFrame": 1083,
+      "endFrame": 1425,
+      "narration": "Interested hai? To abhi mujhe DM kar REFER. Details samjha dunga. Chalo bhai, reels ke saath referrals bhi!",
+      "poses": ["pose_explaining.png", "pose_confident.png"],
+      "keyVisuals": [
+        "Animated Illustrative DRA Dashboard (Referral Links, Lead Status, Business Overview, Earnings Overview — no fake amounts)",
+        "DM 'REFER' notification pill at 37.82s",
+        "CHECK YOUR ELIGIBILITY / EXPLORE ANGEL ONE DRA + angelone.in/dra + QR/Link slot + readable SEBI disclaimer"
+      ]
+    }
+  ]
+}

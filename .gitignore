@@ -1,0 +1,8 @@
+# Rebuildable dependencies & caches (blocked >100MB binaries on GitHub; restored via setup commands)
+**/node_modules/
+**/.cache/
+**/.remotion/chrome-headless-shell/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

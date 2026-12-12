@@ -1,0 +1,44 @@
+TECH GPT — FREE AI VIDEO EDITING WITH GOOGLE ANTIGRAVITY
+Resource pack for the video "Editing with Antigravity for Free"
+==========================================================================
+
+WHAT'S IN THIS FOLDER (use them in this order)
+
+  00_START_HERE.txt              <- you are here
+  01_Setup_Guide.txt             install Antigravity + the free editing tools, step by step
+  02_Install_Tools_Prompt.txt    paste into Antigravity: it installs and tests every tool for you
+  03_ChatGPT_Prompt_Builder.txt  give ChatGPT your script + reference video -> it writes your master prompt
+  04_Editing_Master_Prompt.txt   the full editing master prompt (ready to fill in and paste into Antigravity)
+  05_Upgrade_Prompt.txt          paste after the first render to fix and polish the edit
+  06_Tips_and_Troubleshooting.txt  quota limits, common errors, how to get better results
+
+
+THE WORKFLOW IN 6 STEPS (same as in the video)
+
+  1. Make a new folder for your project (example: AI VIDEO EDITOR).
+  2. Install Google Antigravity and open that folder in it (01_Setup_Guide.txt).
+  3. Paste 02_Install_Tools_Prompt.txt -> Antigravity installs FFmpeg, Whisper,
+     Remotion, HyperFrames and the video-analysis skill, and tests each one.
+  4. Put your reference video (a style you like, e.g. from Pinterest or YouTube)
+     and your script / voiceover in a "References" folder.
+  5. Build your master prompt (03 + 04) and paste it into Antigravity.
+  6. Watch the first render, then paste 05_Upgrade_Prompt.txt with your notes.
+
+
+LINKS
+
+  Google Antigravity ........ https://antigravity.google/
+  Remotion .................. https://github.com/remotion-dev/remotion
+  HyperFrames ............... https://github.com/heygen-com/hyperframes
+  FFmpeg .................... https://ffmpeg.org/
+  Video analysis skill ...... https://github.com/bradautomates/claude-video
+
+
+IMPORTANT
+
+  * Antigravity has a free plan with usage limits. Model names, availability
+    and quotas can change at any time.
+  * Never paste passwords, API keys or tokens into a prompt.
+  * Only use reference videos, music, logos and footage you are allowed to use.
+
+Made by TECH GPT. Subscribe for more AI experiments.

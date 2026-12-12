@@ -1,0 +1,36 @@
+{
+  "video": "c:\\Users\\AMAN\\Desktop\\edits\\output\\angel_one_referral_final.mp4",
+  "check_a_no_text_overlaps": {
+    "passed": true,
+    "overlap_count": 0,
+    "samples": []
+  },
+  "check_b_caption_gaps_and_tokens": {
+    "passed": true,
+    "dom_gap_errors": [],
+    "chunks_total": 52,
+    "glued_tokens_over_14_alpha": [],
+    "oversized_groups_over_3w_or_22c": []
+  },
+  "check_c_disclaimer_rules": {
+    "passed": true,
+    "error_count": 0,
+    "errors": []
+  },
+  "check_d_min_40px_text": {
+    "passed": true,
+    "violations": []
+  },
+  "check_e_seamless_loop_ssim": {
+    "passed": true,
+    "first_vs_last_ssim": 0.8837
+  },
+  "check_f_character_and_audio_unchanged": {
+    "passed": true,
+    "mean_face_lips_diff": 1.1772,
+    "integrated_lufs": -14.49
+  },
+  "all_checks_passed": true,
+  "contact_sheet": "c:\\Users\\AMAN\\Desktop\\edits\\output\\qa_patch_frames\\contact_sheet_7timestamps.png",
+  "loop_pair": "c:\\Users\\AMAN\\Desktop\\edits\\output\\qa_patch_frames\\loop_first_vs_last.png"
+}

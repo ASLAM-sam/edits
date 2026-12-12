@@ -1,0 +1,130 @@
+{
+  "projects": [
+    {
+      "project": "angel_one_referral_v2",
+      "output": "output/angel_one_referral_v2.mp4",
+      "duration_sec": 45.8,
+      "sfx_used": [
+        {
+          "ts": 0.02,
+          "trim": 0.7,
+          "vol": 0.34,
+          "moment": "Frame 0 headline slam whoosh",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/Fast whoosh.wav"
+        },
+        {
+          "ts": 0.14,
+          "trim": 0.75,
+          "vol": 0.24,
+          "moment": "Opening phone scroll",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/mouse-clicks-and-scrolling-54931.mp3"
+        },
+        {
+          "ts": 0.94,
+          "trim": 0.7,
+          "vol": 0.3,
+          "moment": "Hook look-at-camera after Sun bhai",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/UI SFX/ES_Scifi Hit, Small, Futuristic, Variations - Epidemic Sound.mp3"
+        },
+        {
+          "ts": 4.82,
+          "trim": 0.75,
+          "vol": 0.3,
+          "moment": "Hook to Opportunity transition",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/Cool whoosh.wav"
+        },
+        {
+          "ts": 7.12,
+          "trim": 0.85,
+          "vol": 0.34,
+          "moment": "Angel One official logo reveal",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/SaaS SFX/8. Bleep Bloop.wav"
+        },
+        {
+          "ts": 11.35,
+          "trim": 1.1,
+          "vol": 0.32,
+          "moment": "\u20b9150 eligible referral reward sparkle",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/UI SFX/ES_Success, Reward, Bright, Happy Twinkle, Short - Epidemic Sound.mp3"
+        },
+        {
+          "ts": 11.86,
+          "trim": 0.85,
+          "vol": 0.32,
+          "moment": "\u20b9150 coin burst cash ding",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/450 Cinematic SFX/mix/dragon-studio-cash-register-kaching-376867.mp3"
+        },
+        {
+          "ts": 14.55,
+          "trim": 0.75,
+          "vol": 0.3,
+          "moment": "\u20b9100 friend referral bonus pop",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/ui-pop-up-14-197900.mp3"
+        },
+        {
+          "ts": 14.62,
+          "trim": 0.9,
+          "vol": 0.3,
+          "moment": "\u20b9100 coin burst ding bell",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/memes/Done Bell.mp3"
+        },
+        {
+          "ts": 16.15,
+          "trim": 0.85,
+          "vol": 0.3,
+          "moment": "Process scene transition sweep",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/Swoosh 2.wav"
+        },
+        {
+          "ts": 17.68,
+          "trim": 0.55,
+          "vol": 0.32,
+          "moment": "Phone interaction \u2014 Refer",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/UI SFX/ES_Select, Smartphone, Short 01 - Epidemic Sound.mp3"
+        },
+        {
+          "ts": 19.25,
+          "trim": 0.5,
+          "vol": 0.34,
+          "moment": "Account opening UI tap",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/SaaS SFX/5. Click.mp3"
+        },
+        {
+          "ts": 21.15,
+          "trim": 0.65,
+          "vol": 0.35,
+          "moment": "Eligibility verification pop",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/bubble-pop-293342.mp3"
+        },
+        {
+          "ts": 25.18,
+          "trim": 0.85,
+          "vol": 0.28,
+          "moment": "Friends referral network sweep",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/Cool whoosh.wav"
+        },
+        {
+          "ts": 29.75,
+          "trim": 1.2,
+          "vol": 0.26,
+          "moment": "Upcoming opportunities riser",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/SaaS SFX/1. Riser.mp3"
+        },
+        {
+          "ts": 37.82,
+          "trim": 0.9,
+          "vol": 0.42,
+          "moment": "Instagram DM 'REFER' notification",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/notification-ping-372479.mp3"
+        },
+        {
+          "ts": 40.42,
+          "trim": 0.7,
+          "vol": 0.34,
+          "moment": "Final tagline card pop",
+          "path": "References/1000+PRO SFX/1000+PRO SFX/336 SFX/MIX/ui-pop-up-15-197897.mp3"
+        }
+      ]
+    }
+  ]
+}

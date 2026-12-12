@@ -1,0 +1,40 @@
+TIPS & TROUBLESHOOTING
+==========================================================================
+
+BETTER RESULTS
+  - Choose a reference video with a clear, strong style (bold typography,
+    clean colours). The agent copies what it can see.
+  - Give the agent your real logos/screenshots in the References folder
+    instead of letting it guess.
+  - Be specific in feedback: timestamp + what is wrong + what you want.
+      Bad:  "make it better"
+      Good: "At 0:14 show the YouTube logo when I say 'YouTube', top-right, small."
+  - Short videos first. Once you like the style, do longer ones.
+  - You can also just speak your feedback (voice input) — it works the same.
+
+"MODEL UNAVAILABLE / RETRYING" OR QUOTA REACHED
+  - The free plan has usage limits. Wait for the quota to reset, or switch
+    to another model in the model selector, then say: "Continue from where you stopped."
+  - Your files stay in the workspace, so nothing is lost.
+
+RENDER IS VERY SLOW OR THE PC HANGS
+  - Close other heavy apps (games, many browser tabs).
+  - Ask: "Render in smaller chunks with lower concurrency and resume if it fails."
+
+TOOL INSTALL FAILED
+  - Reply: "The <tool name> test failed. Fix it and test it again."
+  - On Windows, if a command is "not recognised", restart Antigravity so the
+    new PATH is loaded.
+
+WRONG OR FAKE LOGO / TEXT ON SCREEN
+  - Say: "Replace the <brand> logo with the official one from <official site>"
+    or put the correct logo file in References and point to it.
+
+AUDIO OUT OF SYNC
+  - Say: "Check audio/video sync against my original voiceover and fix any offset."
+
+SAFETY
+  - Never paste passwords, API keys or tokens into chats or prompts.
+  - Ask the agent to blur any email addresses, keys or private info that
+    appear in screen recordings.
+  - Only use music, reference clips and assets you have the right to use.

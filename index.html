@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visual Brief / Reference Sheet — Scene 01 - Shot 01</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-accent-bar" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Top Meta Header -->
+    <header class="top-meta">
+      <span class="meta-kicker">VISUAL BRIEF / REFERENCE SHEET</span>
+      <div class="top-meta-right">
+        <span class="scene-badge" id="sceneBadge">SCENE 01 - SHOT 01</span>
+        <div class="toolbar-actions">
+          <button type="button" class="btn btn-ghost" id="toggleEditBtn" aria-pressed="false">
+            <span class="dot" aria-hidden="true"></span>
+            Edit Brief
+          </button>
+          <button type="button" class="btn btn-ghost" id="resetBriefBtn" title="Reset to original brief">
+            Reset
+          </button>
+          <button type="button" class="btn btn-primary" id="exportJsonBtn">
+            Export JSON
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Title -->
+    <section class="hero">
+      <h1 class="hero-title" id="heroTitle" contenteditable="false">2D Anime-Style Illustration</h1>
+      <p class="hero-subtitle" id="heroSubtitle" contenteditable="false">Character Design &amp; Composition Brief</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- 4 Spec Metadata Cards -->
+    <section class="meta-grid" aria-label="Brief specifications">
+      <article class="meta-card">
+        <span class="meta-card-label">FORMAT</span>
+        <strong class="meta-card-value editable-field" data-key="format" id="specFormat">2D Digital</strong>
+      </article>
+      <article class="meta-card">
+        <span class="meta-card-label">STYLE</span>
+        <strong class="meta-card-value editable-field" data-key="style" id="specStyle">Anime</strong>
+      </article>
+      <article class="meta-card">
+        <span class="meta-card-label">FRAMING</span>
+        <strong class="meta-card-value editable-field" data-key="framing" id="specFraming">Medium Shot</strong>
+      </article>
+      <article class="meta-card">
+        <span class="meta-card-label">BACKGROUND</span>
+        <strong class="meta-card-value editable-field" data-key="background" id="specBackground">Deep Purple</strong>
+      </article>
+    </section>
+
+    <!-- Main 2-Column Workspace -->
+    <main class="workspace-grid">
+      <!-- Left Column: Tracks & Prompt Output -->
+      <section class="tracks-column" aria-label="Design tracks">
+        <article class="track-card">
+          <div class="track-header">
+            <span class="track-number">TRACK 01</span>
+            <h2 class="track-title">STYLE</h2>
+          </div>
+          <div class="track-divider"></div>
+          <p class="track-body editable-field" data-key="track01" id="track01Text">
+            A 2D anime-style digital illustration of a youthful character, featuring thick, bold outlines and smooth digital coloring with a casual, cool aesthetic.
+          </p>
+        </article>
+
+        <article class="track-card">
+          <div class="track-header">
+            <span class="track-number">TRACK 02</span>
+            <h2 class="track-title">CHARACTER</h2>
+          </div>
+          <div class="track-divider"></div>
+          <p class="track-body editable-field" data-key="track02" id="track02Text">
+            The character is a teenage boy with tan skin, messy and voluminous curly black hair with bangs over his forehead, and a subtle fade on the sides. He has a calm, indifferent, or half-lidded gaze with black eyes, small dark eyebrows, and a small, neutral mouth. He is wearing small black stud earrings in both ears and a thin silver necklace with a round, dark pendant. He wears a loose, oversized beige or light cream-colored sweatshirt with ribbed cuffs and collar, with his hands casually tucked into the pockets of his dark pants.
+          </p>
+        </article>
+
+        <article class="track-card">
+          <div class="track-header">
+            <span class="track-number">TRACK 03</span>
+            <h2 class="track-title">COMPOSITION</h2>
+          </div>
+          <div class="track-divider"></div>
+          <p class="track-body editable-field" data-key="track03" id="track03Text">
+            He is shown in a medium-shot, front-facing view from the waist up. He has a heavy, dark outline that makes him pop, with a soft shadow cast behind him on a solid, deep purple background. The overall style is clean and vibrant, with flat shading and subtle gradients, evoking a laid-back and slightly moody cartoon/anime vibe.
+          </p>
+        </article>
+
+        <!-- Color Palette & Compiled Prompt -->
+        <article class="track-card utility-card">
+          <div class="track-header space-between">
+            <div class="track-header-left">
+              <span class="track-number">UTILITY</span>
+              <h2 class="track-title">COMPILED PROMPT &amp; PALETTE</h2>
+            </div>
+            <button type="button" class="btn btn-sm btn-primary" id="copyPromptBtn">Copy Prompt</button>
+          </div>
+          <div class="track-divider"></div>
+
+          <div class="palette-row" aria-label="Reference color palette">
+            <div class="swatch-item" title="Backdrop: Deep Purple (#3B1D6A)">
+              <span class="swatch-dot" style="background: #3B1D6A;"></span>
+              <span>Backdrop</span>
+            </div>
+            <div class="swatch-item" title="Accent: Violet (#8B5CF6)">
+              <span class="swatch-dot" style="background: #8B5CF6;"></span>
+              <span>Accent</span>
+            </div>
+            <div class="swatch-item" title="Skin: Tan (#C68B59)">
+              <span class="swatch-dot" style="background: #C68B59;"></span>
+              <span>Skin</span>
+            </div>
+            <div class="swatch-item" title="Sweatshirt: Cream (#E6DCCB)">
+              <span class="swatch-dot" style="background: #E6DCCB;"></span>
+              <span>Sweatshirt</span>
+            </div>
+            <div class="swatch-item" title="Hair & Outline (#141418)">
+              <span class="swatch-dot" style="background: #141418;"></span>
+              <span>Ink / Hair</span>
+            </div>
+          </div>
+
+          <pre class="prompt-preview" id="compiledPrompt"></pre>
+        </article>
+      </section>
+
+      <!-- Right Column: Visual Stage & Variation Switcher -->
+      <aside class="stage-column" aria-label="Character artwork preview">
+        <div class="stage-card">
+          <div class="stage-card-header">
+            <div>
+              <span class="stage-kicker">SHOT PREVIEW</span>
+              <h2 class="stage-title" id="activeShotLabel">Primary — Front Medium Shot</h2>
+            </div>
+            <span class="shot-tag" id="activeShotFraming">Medium Shot</span>
+          </div>
+
+          <div class="artwork-frame" id="artworkFrame">
+            <img
+              id="activeArtworkImg"
+              src="assets/primary/scene-01-shot-01.png"
+              alt="2D anime-style illustration of teenage boy in oversized cream sweatshirt against deep purple background"
+            />
+            <div class="artwork-fallback hidden" id="artworkFallback">
+              <p>Artwork asset loading or missing.</p>
+              <code>assets/primary/scene-01-shot-01.png</code>
+            </div>
+          </div>
+
+          <div class="variation-strip" role="tablist" aria-label="Shot variations">
+            <button
+              type="button"
+              class="variation-thumb active"
+              role="tab"
+              aria-selected="true"
+              data-shot-index="0"
+            >
+              <img src="assets/primary/scene-01-shot-01.png" alt="Primary Front Shot thumbnail" />
+              <span>01 · Primary</span>
+            </button>
+            <button
+              type="button"
+              class="variation-thumb"
+              role="tab"
+              aria-selected="false"
+              data-shot-index="1"
+            >
+              <img src="assets/variations/three-quarter.png" alt="3/4 Pose Variation thumbnail" />
+              <span>02 · 3/4 Pose</span>
+            </button>
+            <button
+              type="button"
+              class="variation-thumb"
+              role="tab"
+              aria-selected="false"
+              data-shot-index="2"
+            >
+              <img src="assets/variations/closeup-moody.png" alt="Moody Close-Up Variation thumbnail" />
+              <span>03 · Close-Up</span>
+            </button>
+          </div>
+
+          <div class="stage-footer-actions">
+            <label class="btn btn-ghost btn-sm upload-label">
+              Load Custom Image
+              <input type="file" id="customImageInput" accept="image/*" hidden />
+            </label>
+            <a class="btn btn-ghost btn-sm" id="downloadActiveBtn" href="assets/primary/scene-01-shot-01.png" download="scene-01-shot-01.png">
+              Download PNG
+            </a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Timeline Ruler (Matching Reference Sheet Footer Aesthetic) -->
+    <section class="timeline-section" aria-label="Shot timeline scrubber">
+      <div class="timeline-ruler" id="timelineRuler">
+        <div class="timeline-ticks" id="timelineTicks" aria-hidden="true"></div>
+        <div class="playhead" id="timelinePlayhead" style="left: 18%;">
+          <div class="playhead-cap"></div>
+          <div class="playhead-stem"></div>
+        </div>
+      </div>
+      <div class="timeline-labels">
+        <button type="button" class="timeline-marker active" data-shot-index="0">00:00 · PRIMARY</button>
+        <button type="button" class="timeline-marker" data-shot-index="1">00:12 · 3/4 POSE</button>
+        <button type="button" class="timeline-marker" data-shot-index="2">00:24 · CLOSE-UP</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bottom-meta">
+      <span>ANIME ILLUSTRATION BRIEF</span>
+      <span>PAGE 01 / 01</span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

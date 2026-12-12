@@ -1,0 +1,37 @@
+TECH GPT — UPGRADE / REVISION PROMPT
+==========================================================================
+Use this after the first render. Watch your video, write down what you
+don't like (with timestamps), put your notes in the [MY NOTES] section,
+then copy everything below the line into Antigravity.
+
+
+COPY EVERYTHING BELOW THIS LINE
+--------------------------------------------------------------------------
+
+# VIDEO V2 — MAJOR PROFESSIONAL EDITING REVISION
+
+## PRIMARY OBJECTIVE
+The first version has been rendered, but I am not satisfied with its visual quality. Upgrade it to a premium, professionally edited level while keeping my original voice, script and timing.
+
+## MY NOTES (fix every one of these)
+- [0:00–0:05] [example: the logo appears too late — it must land exactly when I say the name]
+- [0:12] [example: text is cut off on the right side]
+- [0:20] [example: this part feels empty — show the real interface instead of plain text]
+- [anything else]
+
+## GENERAL UPGRADES
+1. Visual quality: cleaner layouts, consistent margins, one clear focal point per scene, more negative space. No clutter.
+2. Show instead of tell: replace text-only screens with real logos, app interfaces, browser mockups, icons and animated examples of what I am talking about.
+3. Pacing: tighten timing so every visual lands on the spoken word; remove dead air between animations.
+4. Motion: smoother easing and springs, masked text reveals, subtle camera moves. No glow, no cheap effects.
+5. Style consistency: same fonts, colours and animation language in every scene, matching the reference.
+6. Sound: music ducked under my voice, subtle SFX on key moments, no effect stacking; final loudness about -14 LUFS.
+
+## QUALITY CONTROL (before you deliver)
+- Render, then inspect real frames across the whole video.
+- Check: no overlapping or cut-off text, correct logos, nothing covering important content, audio in sync.
+- Fix every issue and render again.
+
+## DELIVERABLE
+Render the upgraded final MP4 (1920x1080). Tell me the file path, what you changed and what you checked.
+Continue without asking for unnecessary approvals; if something genuinely blocks you, save progress and tell me exactly what you need.

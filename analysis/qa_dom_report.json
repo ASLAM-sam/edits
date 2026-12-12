@@ -1,0 +1,925 @@
+{
+  "frames": [
+    {
+      "frame": 0,
+      "nodes": [
+        {
+          "role": "fixed-title-block",
+          "text": "SUN",
+          "fontSize": 96,
+          "lines": 1,
+          "x": 317.2,
+          "y": 242.5,
+          "width": 173.3,
+          "height": 182.7,
+          "right": 490.6,
+          "bottom": 425.2
+        },
+        {
+          "role": "scene-body-block",
+          "text": "₹150",
+          "fontSize": 82,
+          "lines": 1,
+          "x": 433.3,
+          "y": 475,
+          "width": 143.3,
+          "height": 123,
+          "right": 576.7,
+          "bottom": 598
+        },
+        {
+          "role": "caption-word",
+          "text": "SUN",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 353,
+          "y": 1229,
+          "width": 119.5,
+          "height": 120,
+          "right": 472.5,
+          "bottom": 1349
+        },
+        {
+          "role": "caption-word",
+          "text": "BHAI,",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 494.9,
+          "y": 1229,
+          "width": 162.1,
+          "height": 120,
+          "right": 657,
+          "bottom": 1349
+        }
+      ],
+      "captionBox": {
+        "x": 330.046875,
+        "y": 1236,
+        "right": 679.953125,
+        "bottom": 1342
+      },
+      "disclaimerBox": null
+    },
+    {
+      "frame": 45,
+      "nodes": [
+        {
+          "role": "fixed-title-block",
+          "text": "PAISA",
+          "fontSize": 96,
+          "lines": 1,
+          "x": 151.2,
+          "y": 255.9,
+          "width": 222.9,
+          "height": 143.2,
+          "right": 374.2,
+          "bottom": 399.1
+        },
+        {
+          "role": "fixed-title-block",
+          "text": "KAMANA HAI?",
+          "fontSize": 96,
+          "lines": 1,
+          "x": 374.2,
+          "y": 255.9,
+          "width": 484.6,
+          "height": 143.2,
+          "right": 858.7,
+          "bottom": 399.1
+        },
+        {
+          "role": "scene-body-block",
+          "text": "CREATOR REFERRAL REEL",
+          "fontSize": 40,
+          "lines": 1,
+          "x": 93,
+          "y": 447.2,
+          "width": 486.2,
+          "height": 56,
+          "right": 579.2,
+          "bottom": 503.2
+        },
+        {
+          "role": "scene-body-block",
+          "text": "Sirf Reels Scroll Karte Rahoge?",
+          "fontSize": 46,
+          "lines": 1,
+          "x": 93,
+          "y": 510.2,
+          "width": 717.3,
+          "height": 64,
+          "right": 810.3,
+          "bottom": 574.2
+        },
+        {
+          "role": "caption-word",
+          "text": "PAISA",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 211.4,
+          "y": 1217.7,
+          "width": 177.3,
+          "height": 120,
+          "right": 388.7,
+          "bottom": 1337.7
+        },
+        {
+          "role": "caption-word",
+          "text": "KAMANA",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 411.1,
+          "y": 1217.7,
+          "width": 263.4,
+          "height": 120,
+          "right": 674.5,
+          "bottom": 1337.7
+        },
+        {
+          "role": "caption-word",
+          "text": "HAI",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 696.9,
+          "y": 1217.7,
+          "width": 101.7,
+          "height": 120,
+          "right": 798.6,
+          "bottom": 1337.7
+        }
+      ],
+      "captionBox": {
+        "x": 188.421875,
+        "y": 1224.6531982421875,
+        "right": 821.578125,
+        "bottom": 1330.6531982421875
+      },
+      "disclaimerBox": null
+    },
+    {
+      "frame": 90,
+      "nodes": [
+        {
+          "role": "fixed-title-block",
+          "text": "PAISA",
+          "fontSize": 96,
+          "lines": 1,
+          "x": 146.9,
+          "y": 255,
+          "width": 225.7,
+          "height": 145,
+          "right": 372.5,
+          "bottom": 400
+        },
+        {
+          "role": "fixed-title-block",
+          "text": "KAMANA HAI?",
+          "fontSize": 96,
+          "lines": 1,
+          "x": 372.5,
+          "y": 255,
+          "width": 490.5,
+          "height": 145,
+          "right": 863.1,
+          "bottom": 400
+        },
+        {
+          "role": "scene-body-block",
+          "text": "CREATOR REFERRAL REEL",
+          "fontSize": 40,
+          "lines": 1,
+          "x": 93,
+          "y": 451.4,
+          "width": 486.2,
+          "height": 56,
+          "right": 579.2,
+          "bottom": 507.4
+        },
+        {
+          "role": "scene-body-block",
+          "text": "Sirf Reels Scroll Karte Rahoge?",
+          "fontSize": 46,
+          "lines": 1,
+          "x": 93,
+          "y": 514.4,
+          "width": 717.3,
+          "height": 64,
+          "right": 810.3,
+          "bottom": 578.4
+        },
+        {
+          "role": "caption-word",
+          "text": "BHAR",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 266.2,
+          "y": 1218.3,
+          "width": 161.6,
+          "height": 120,
+          "right": 427.8,
+          "bottom": 1338.3
+        },
+        {
+          "role": "caption-word",
+          "text": "PHONE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 450.1,
+          "y": 1218.3,
+          "width": 197.4,
+          "height": 120,
+          "right": 647.5,
+          "bottom": 1338.3
+        },
+        {
+          "role": "caption-word",
+          "text": "PE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 669.9,
+          "y": 1218.3,
+          "width": 73.9,
+          "height": 120,
+          "right": 743.8,
+          "bottom": 1338.3
+        }
+      ],
+      "captionBox": {
+        "x": 243.1875,
+        "y": 1225.3238525390625,
+        "right": 766.8125,
+        "bottom": 1331.3238525390625
+      },
+      "disclaimerBox": null
+    },
+    {
+      "frame": 225,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "ANGEL",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 289.4,
+          "y": 1218.9,
+          "width": 190.2,
+          "height": 120,
+          "right": 479.5,
+          "bottom": 1338.9
+        },
+        {
+          "role": "caption-word",
+          "text": "ONE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 501.9,
+          "y": 1218.9,
+          "width": 116.5,
+          "height": 120,
+          "right": 618.4,
+          "bottom": 1338.9
+        },
+        {
+          "role": "caption-word",
+          "text": "KA",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 640.8,
+          "y": 1218.9,
+          "width": 79.8,
+          "height": 120,
+          "right": 720.6,
+          "bottom": 1338.9
+        }
+      ],
+      "captionBox": {
+        "x": 266.359375,
+        "y": 1225.9351806640625,
+        "right": 743.625,
+        "bottom": 1331.9351806640625
+      },
+      "disclaimerBox": null
+    },
+    {
+      "frame": 330,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "KAMA",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 245.5,
+          "y": 1218.9,
+          "width": 181.5,
+          "height": 120,
+          "right": 427,
+          "bottom": 1338.9
+        },
+        {
+          "role": "caption-word",
+          "text": "SAKTA",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 449.4,
+          "y": 1218.9,
+          "width": 191,
+          "height": 120,
+          "right": 640.4,
+          "bottom": 1338.9
+        },
+        {
+          "role": "caption-word",
+          "text": "HAI",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 662.8,
+          "y": 1218.9,
+          "width": 101.7,
+          "height": 120,
+          "right": 764.5,
+          "bottom": 1338.9
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 222.515625,
+        "y": 1225.9451904296875,
+        "right": 787.484375,
+        "bottom": 1331.9451904296875
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 360,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "₹150",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 293.6,
+          "y": 1219,
+          "width": 152.6,
+          "height": 120,
+          "right": 446.3,
+          "bottom": 1339
+        },
+        {
+          "role": "caption-word",
+          "text": "RUPAYE.",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 468.7,
+          "y": 1219,
+          "width": 247.7,
+          "height": 120,
+          "right": 716.3,
+          "bottom": 1339
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 270.640625,
+        "y": 1226.018310546875,
+        "right": 739.34375,
+        "bottom": 1332.018310546875
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 444,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "BHI",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 241.8,
+          "y": 1219.2,
+          "width": 101.1,
+          "height": 120,
+          "right": 343,
+          "bottom": 1339.2
+        },
+        {
+          "role": "caption-word",
+          "text": "₹100",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 365.3,
+          "y": 1219.2,
+          "width": 152.6,
+          "height": 120,
+          "right": 518,
+          "bottom": 1339.2
+        },
+        {
+          "role": "caption-word",
+          "text": "RUPAYE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 540.4,
+          "y": 1219.2,
+          "width": 227.8,
+          "height": 120,
+          "right": 768.2,
+          "bottom": 1339.2
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 218.8125,
+        "y": 1226.1650390625,
+        "right": 791.171875,
+        "bottom": 1332.1650390625
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 600,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "PROCESS",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 200.3,
+          "y": 1217.6,
+          "width": 270.7,
+          "height": 120,
+          "right": 471,
+          "bottom": 1337.6
+        },
+        {
+          "role": "caption-word",
+          "text": "COMPLETE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 493.3,
+          "y": 1217.6,
+          "width": 316.4,
+          "height": 120,
+          "right": 809.8,
+          "bottom": 1337.6
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 177.25,
+        "y": 1224.5972900390625,
+        "right": 832.75,
+        "bottom": 1330.5972900390625
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 660,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "VERIFICATION",
+          "fontSize": 72,
+          "lines": 1,
+          "x": 172.4,
+          "y": 1228.9,
+          "width": 360.2,
+          "height": 109,
+          "right": 532.6,
+          "bottom": 1337.9
+        },
+        {
+          "role": "caption-word",
+          "text": "COMPLETE",
+          "fontSize": 72,
+          "lines": 1,
+          "x": 552.8,
+          "y": 1228.9,
+          "width": 284.8,
+          "height": 109,
+          "right": 837.6,
+          "bottom": 1337.9
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 149.4375,
+        "y": 1234.9439697265625,
+        "right": 860.5625,
+        "bottom": 1332.5377197265625
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 810,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "APNE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 240.5,
+          "y": 1218.9,
+          "width": 155.8,
+          "height": 120,
+          "right": 396.3,
+          "bottom": 1338.9
+        },
+        {
+          "role": "caption-word",
+          "text": "FRIENDS",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 418.7,
+          "y": 1218.9,
+          "width": 248.5,
+          "height": 120,
+          "right": 667.2,
+          "bottom": 1338.9
+        },
+        {
+          "role": "caption-word",
+          "text": "KO",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 689.6,
+          "y": 1218.9,
+          "width": 79.9,
+          "height": 120,
+          "right": 769.5,
+          "bottom": 1338.9
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 217.515625,
+        "y": 1225.9351806640625,
+        "right": 792.484375,
+        "bottom": 1331.9351806640625
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 990,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "WALE",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 226.8,
+          "y": 1219,
+          "width": 165.8,
+          "height": 120,
+          "right": 392.6,
+          "bottom": 1339
+        },
+        {
+          "role": "caption-word",
+          "text": "HAIN",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 415,
+          "y": 1219,
+          "width": 143.1,
+          "height": 120,
+          "right": 558.1,
+          "bottom": 1339
+        },
+        {
+          "role": "caption-word",
+          "text": "JAHAN",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 580.5,
+          "y": 1219,
+          "width": 202.7,
+          "height": 120,
+          "right": 783.2,
+          "bottom": 1339
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 203.765625,
+        "y": 1225.974609375,
+        "right": 806.234375,
+        "bottom": 1331.974609375
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 1020,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "SIMPLE",
+          "fontSize": 72,
+          "lines": 1,
+          "x": 143.5,
+          "y": 1220,
+          "width": 204.2,
+          "height": 109,
+          "right": 347.7,
+          "bottom": 1329
+        },
+        {
+          "role": "caption-word",
+          "text": "ACCOUNT",
+          "fontSize": 72,
+          "lines": 1,
+          "x": 367.9,
+          "y": 1220,
+          "width": 246.8,
+          "height": 109,
+          "right": 614.6,
+          "bottom": 1329
+        },
+        {
+          "role": "caption-word",
+          "text": "OPENING",
+          "fontSize": 72,
+          "lines": 1,
+          "x": 634.8,
+          "y": 1220,
+          "width": 231.7,
+          "height": 109,
+          "right": 866.5,
+          "bottom": 1329
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 120.546875,
+        "y": 1225.9957275390625,
+        "right": 889.453125,
+        "bottom": 1323.5894775390625
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 1140,
+      "nodes": [
+        {
+          "role": "caption-word",
+          "text": "DM",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 261.9,
+          "y": 1220.6,
+          "width": 102.3,
+          "height": 120,
+          "right": 364.3,
+          "bottom": 1340.6
+        },
+        {
+          "role": "caption-word",
+          "text": "KAR",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 386.7,
+          "y": 1220.6,
+          "width": 119.5,
+          "height": 120,
+          "right": 506.2,
+          "bottom": 1340.6
+        },
+        {
+          "role": "caption-word",
+          "text": "'REFER'",
+          "fontSize": 80,
+          "lines": 1,
+          "x": 528.6,
+          "y": 1220.6,
+          "width": 219.5,
+          "height": 120,
+          "right": 748,
+          "bottom": 1340.6
+        },
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": {
+        "x": 238.9375,
+        "y": 1227.6094970703125,
+        "right": 771.046875,
+        "bottom": 1333.6094970703125
+      },
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 1320,
+      "nodes": [
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": null,
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 1368,
+      "nodes": [
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": null,
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    },
+    {
+      "frame": 1373,
+      "nodes": [
+        {
+          "role": "disclaimer-pill",
+          "text": "*Subject to Angel One eligibility & terms. No guaranteed income.\nInvestments in securities market are subject to market risks.",
+          "fontSize": 30,
+          "lines": 2,
+          "x": 80.2,
+          "y": 1459,
+          "width": 849.6,
+          "height": 69.6,
+          "right": 929.8,
+          "bottom": 1528.6
+        }
+      ],
+      "captionBox": null,
+      "disclaimerBox": {
+        "x": 55,
+        "y": 1450,
+        "right": 955,
+        "bottom": 1539.1875
+      }
+    }
+  ]
+}
